@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.3.26"
+version       = "0.3.27"
 author        = "Antonis Geralis"
 description   = "A drop-in solution to use mimalloc in Nim"
 license       = "MIT"
